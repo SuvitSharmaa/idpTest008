@@ -1,0 +1,10 @@
+apiVersion: harness.io/v1
+kind: Component
+type: service
+identifier: idpTest008
+name: idpTest008
+orgIdentifier: default
+projectIdentifier: p1
+owner: account/suvit.sharma@harness.io
+spec:
+  lifecycle: experimental
